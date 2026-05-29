@@ -1,5 +1,8 @@
 # VortexCipher-64: Özgün Blok Şifre Algoritması
 
+[![CI](https://github.com/mbesirkesen/sifreleme-algoritmasi/actions/workflows/ci.yml/badge.svg)](https://github.com/mbesirkesen/sifreleme-algoritmasi/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ## 📋 Genel Bakış
 
 VortexCipher-64, özgün olarak tasarlanmış bir blok şifre algoritmasıdır. Algoritma adını, şifreleme sürecinde verinin döngüsel dönüşümlerden geçmesi ve her turda farklı kriptografik işlemlerin uygulanmasından almaktadır. Bu dönüşümler, veriyi bir girdap (vortex) gibi karıştırarak güçlü bir şifreleme sağlamaktadır.
@@ -20,11 +23,11 @@ VortexCipher-64, özgün olarak tasarlanmış bir blok şifre algoritmasıdır. 
 
 ## 🚀 Kurulum
 
-Python 3.6 veya üzeri gereklidir. Ek paket kurulumu gerekmez.
+Python 3.10 veya üzeri önerilir. Harici bağımlılık yoktur (yalnızca standart kütüphane).
 
 ```bash
-# Projeyi indirin veya klonlayın
-# Tüm dosyalar aynı dizinde olmalıdır
+git clone https://github.com/mbesirkesen/sifreleme-algoritmasi.git
+cd sifreleme-algoritmasi
 ```
 
 ## 📖 Kullanım
@@ -83,15 +86,14 @@ Deşifrelenmiş Metin: MERHABAA
 ## 📁 Dosya Yapısı
 
 ```
-şifreleme algorıtması/
-│
-├── vortexcipher64.py          # Ana algoritma implementasyonu
-├── avalanche_test.py           # Avalanche etkisi testi
-├── test_vortexcipher.py        # Kapsamlı test senaryoları
-├── TASARIM_RAPORU.md           # Detaylı tasarım raporu (Markdown)
-├── TASARIM_RAPORU.txt          # Word'e kopyala-yapıştır için düz metin
-├── PROJE_OZETI.txt             # Proje özeti
-└── README.md                   # Bu dosya
+sifreleme-algoritmasi/
+├── vortexcipher64.py      # Ana algoritma implementasyonu
+├── test_asama2.py         # Aşama 2 doğrulama testleri
+├── test_vortexcipher.py   # Kapsamlı test senaryoları
+├── avalanche_test.py      # Avalanche etkisi testi
+├── TASARIM_RAPORU.md      # Detaylı tasarım raporu
+├── README.md
+└── LICENSE
 ```
 
 ## 🧪 Test Çalıştırma
@@ -99,6 +101,11 @@ Deşifrelenmiş Metin: MERHABAA
 ### Temel Test
 ```bash
 python vortexcipher64.py
+```
+
+### Aşama 2 Testleri
+```bash
+python test_asama2.py
 ```
 
 ### Kapsamlı Testler
@@ -155,7 +162,7 @@ Bu tablo, byte'ların pozisyonlarını yeniden düzenler.
 
 ## 📝 Rapor
 
-Detaylı tasarım raporu için `TASARIM_RAPORU.txt` dosyasını Word'e kopyalayıp yapıştırabilirsiniz. Rapor şu başlıkları içerir:
+Detaylı tasarım raporu için [`TASARIM_RAPORU.md`](TASARIM_RAPORU.md) dosyasına bakın. Rapor şu başlıkları içerir:
 
 - Algoritma Adı ve Genel Bakış
 - Tasarım Şartları ve Seçilen Parametreler
@@ -187,7 +194,7 @@ Bilgi Sistemleri ve Güvenliği Laboratuvar Dersi - Öğrenci Projesi
 
 ## 📄 Lisans
 
-Bu proje eğitim amaçlıdır.
+Bu proje [MIT Lisansı](LICENSE) altında yayımlanmıştır. Algoritma yalnızca eğitim amaçlıdır; üretim ortamında kullanmayın.
 
 ---
 

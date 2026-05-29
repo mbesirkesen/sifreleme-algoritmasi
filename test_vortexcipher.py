@@ -154,21 +154,25 @@ if __name__ == "__main__":
     print("VortexCipher-64 Kapsamlı Test Süiti")
     print("=" * 70 + "\n")
     
+    import sys
+
     try:
         test_basic_encryption_decryption()
         test_different_texts()
         test_different_keys()
         test_block_level()
         test_avalanche_effect()
-        
+
         print("=" * 70)
         print("TÜM TESTLER TAMAMLANDI!")
         print("=" * 70)
-        
+
     except AssertionError as e:
         print(f"\n✗ TEST HATASI: {e}")
+        sys.exit(1)
     except Exception as e:
         print(f"\n✗ BEKLENMEYEN HATA: {e}")
         import traceback
         traceback.print_exc()
+        sys.exit(1)
 

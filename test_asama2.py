@@ -167,6 +167,9 @@ if __name__ == "__main__":
         print("   → Algoritma Aşama 2 gereksinimlerini karşılıyor.")
     else:
         print("\n⚠ BAZI TESTLER BAŞARISIZ!")
-    
+
     print("=" * 70)
+
+    import sys
+    sys.exit(0 if (test1_basarili and test2_basarili) else 1)
 
